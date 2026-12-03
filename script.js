@@ -48,12 +48,12 @@ function showCard() {
     }
 }
 
-/*
+
 quiz.addEventListener("change", () =>{
     checkButton.disabled = false;
     feedback.replaceChildren();   
 });
-*/
+
 
 quiz.addEventListener("submit", (event) =>{
     event.preventDefault();
