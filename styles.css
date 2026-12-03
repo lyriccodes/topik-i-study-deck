@@ -15,11 +15,15 @@ body {
     color: var(--ink);
     font-family: "Quicksand", system-ui, sans-serif;
     font-weight: 600;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: grid;
+    place-items: center;
 }
 
 main {
-    max-width: 36rem;
-    margin: 0 auto;
+    width: min(100%, 39rem);
+    box-sizing: border-box;
     padding: 1.5 rem;
     border: 2px solid var(--accent);
     background: var(--card);
