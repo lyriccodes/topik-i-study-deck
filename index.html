@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf 8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TOPIK I Study Deck</title>
+  <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -14,15 +15,15 @@
 
     <form id="quiz">
       <fieldset lang="ko">
-        <legend>도서관___ 책을 읽어요.</legend>
-
-        <label><input type="radio" name="answer" value="에"> 에</label>
-        <label><input type="radio" name="answer" value="에서"> 에서</label>
-        <label><input type="radio" name="answer" value="와"> 와</label>
+        <legend id = "question"></legend>
+        <div id="choices"></div>
       </fieldset>
 
       <button id="check-answer" type="submit" disabled>Check answer</button>
     </form>
+
     <div id="feedback" aria-live="polite"></div>
+    <button id="next-card" type="button" hidden>Next card</button>
+
   </main>
 </body>
